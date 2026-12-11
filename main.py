@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "Restart Required: I saw the unsaved doc, the live client call, and the 99% render - perfect. This font-tweak update could wait till Christmas, but snooze is just me pretending you have a choice."
+LINE = "Restart Required: You're mid-sentence, screen-sharing with the client, doc unsaved. Perfect — that's my cue. I've been ready since Tuesday. 'Remind me later' means 10 minutes. There is no later."
 
 
 def main() -> None:
